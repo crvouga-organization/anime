@@ -1,0 +1,15 @@
+{
+  "services": {
+    "anime-blog": {
+      "build": {
+        "dockerfile": "./Dockerfile",
+        "context": "."
+      },
+      "hostname": "anime.chrisvouga.dev",
+      "port": 80,
+      "env": {
+        "PORT": "80"
+      }
+    }
+  }
+}
