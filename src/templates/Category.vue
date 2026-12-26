@@ -39,12 +39,8 @@ export default {
       <div class="row">
         <div class="col-12">
           <b-breadcrumb>
-            <BreadcrumbItem to="/">
-              Home
-            </BreadcrumbItem>
-            <BreadcrumbItem to="/post">
-              Posts
-            </BreadcrumbItem>
+            <BreadcrumbItem to="/"> Home </BreadcrumbItem>
+            <BreadcrumbItem to="/post"> Posts </BreadcrumbItem>
             <BreadcrumbItem disabled>
               <div class="badge badge-primary">
                 {{ $page.category.title }}
@@ -55,9 +51,7 @@ export default {
       </div>
       <div class="row">
         <div class="col-12">
-          <p class="h6 m-0 text-muted">
-            Category
-          </p>
+          <p class="h6 m-0 text-muted">Category</p>
           <div class="mt-2" />
           <p
             class="h5 bg-primary font-weight-bold text-white d-inline px-2 py-1 rounded m-0"

@@ -13,12 +13,8 @@ export default {
       <div class="row">
         <div class="col-12">
           <b-breadcrumb>
-            <BreadcrumbItem to="/">
-              Home
-            </BreadcrumbItem>
-            <BreadcrumbItem to="/post">
-              Posts
-            </BreadcrumbItem>
+            <BreadcrumbItem to="/"> Home </BreadcrumbItem>
+            <BreadcrumbItem to="/post"> Posts </BreadcrumbItem>
             <BreadcrumbItem disabled class="text-truncate">
               {{ $page.post.title }}
             </BreadcrumbItem>
@@ -53,7 +49,7 @@ export default {
               class="link mt-2 d-flex align-items-center"
             >
               <b-avatar :src="$page.post.author.image" />
-              <p class="ml-2 m-0 ">
+              <p class="ml-2 m-0">
                 {{ $page.post.author.name }}
               </p>
             </Link>

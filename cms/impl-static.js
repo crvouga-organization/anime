@@ -77,8 +77,7 @@ const StaticCMS = () => {
             url: POST_IMAGE_URL,
           },
           slug: "attack-on-titan-review",
-          body:
-            "Attack on Titan's final season delivers an epic conclusion to the series...",
+          body: "Attack on Titan's final season delivers an epic conclusion to the series...",
           categories: [{ _id: "category-1" }],
           author: {
             _id: "author-1",
@@ -92,8 +91,7 @@ const StaticCMS = () => {
             url: POST_IMAGE_URL,
           },
           slug: "demon-slayer-review",
-          body:
-            "Demon Slayer continues to impress with stunning animation and character development...",
+          body: "Demon Slayer continues to impress with stunning animation and character development...",
           categories: [{ _id: "category-1" }],
           author: {
             _id: "author-2",
@@ -107,8 +105,7 @@ const StaticCMS = () => {
             url: POST_IMAGE_URL,
           },
           slug: "spring-2023-anime",
-          body:
-            "Here's our list of the most anticipated anime coming this spring...",
+          body: "Here's our list of the most anticipated anime coming this spring...",
           categories: [{ _id: "category-2" }],
           author: {
             _id: "author-1",
@@ -122,8 +119,7 @@ const StaticCMS = () => {
             url: POST_IMAGE_URL,
           },
           slug: "manga-for-beginners",
-          body:
-            "If you're new to manga, these ten series are perfect starting points...",
+          body: "If you're new to manga, these ten series are perfect starting points...",
           categories: [{ _id: "category-3" }],
           author: {
             _id: "author-2",

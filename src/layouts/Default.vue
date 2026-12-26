@@ -69,7 +69,7 @@ export default {
       <slot />
     </div>
 
-    <footer class=" bg-dark mt-5 scrollbar-jitter-fix">
+    <footer class="bg-dark mt-5 scrollbar-jitter-fix">
       <div
         class="container d-flex flex-column justify-content-center align-items-center py-5 font-weight-bold"
       >
