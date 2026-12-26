@@ -1,9 +1,7 @@
 <template>
   <Layout>
     <main class="root">
-      <h1 class="title text-primary">
-        404
-      </h1>
+      <h1 class="title text-primary">404</h1>
       <Link to="/" class="btn btn-primary">
         <b-icon-house-fill />
         Go Home

@@ -43,12 +43,8 @@ export default {
       <div class="row">
         <div class="col-12">
           <b-breadcrumb>
-            <BreadcrumbItem to="/">
-              Home
-            </BreadcrumbItem>
-            <BreadcrumbItem to="/author">
-              Authors
-            </BreadcrumbItem>
+            <BreadcrumbItem to="/"> Home </BreadcrumbItem>
+            <BreadcrumbItem to="/author"> Authors </BreadcrumbItem>
             <BreadcrumbItem disabled>
               {{ $page.author.name }}
             </BreadcrumbItem>
@@ -76,9 +72,7 @@ export default {
         <div class="col-12 col-lg-8 container">
           <div class="row justify-content-center">
             <div class="col-12 mt-4">
-              <h2 class="m-0 text-center">
-                Posts
-              </h2>
+              <h2 class="m-0 text-center">Posts</h2>
             </div>
             <div
               class="col-lg-6 col-md-6 col-12 p-2"

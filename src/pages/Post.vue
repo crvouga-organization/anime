@@ -46,19 +46,13 @@ export default {
       <div class="row">
         <div class="col-12">
           <b-breadcrumb>
-            <BreadcrumbItem to="/">
-              Home
-            </BreadcrumbItem>
-            <BreadcrumbItem>
-              Posts
-            </BreadcrumbItem>
+            <BreadcrumbItem to="/"> Home </BreadcrumbItem>
+            <BreadcrumbItem> Posts </BreadcrumbItem>
           </b-breadcrumb>
         </div>
       </div>
 
-      <h2 class="row d-block m-0 text-center">
-        Categories
-      </h2>
+      <h2 class="row d-block m-0 text-center">Categories</h2>
       <div class="row mt-2 justify-content-center">
         <div
           class="col-12 d-flex flex-wrap badge-gap justify-content-center w-100"
@@ -76,9 +70,7 @@ export default {
         </div>
       </div>
 
-      <h2 class="row m-0 d-block mt-4 text-center">
-        Posts
-      </h2>
+      <h2 class="row m-0 d-block mt-4 text-center">Posts</h2>
       <div class="row">
         <div
           class="col-lg-4 col-md-6 col-12 p-2"

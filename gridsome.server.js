@@ -7,7 +7,7 @@
 
 const { CMS } = require("./cms/impl");
 
-module.exports = function(api) {
+module.exports = function (api) {
   api.loadSource(async ({ addCollection, store }) => {
     // Use the Data Store API here: https://gridsome.org/docs/data-store-api/
     const cms = CMS();
@@ -55,7 +55,7 @@ module.exports = function(api) {
         description: category.description,
         posts: store.createReference(
           typeName.Post,
-          category.posts.map((post) => post._id)
+          category.posts.map((post) => post._id),
         ),
       });
     }
@@ -80,7 +80,7 @@ module.exports = function(api) {
         bio: author.bio,
         posts: store.createReference(
           typeName.Post,
-          author.posts.map((post) => post._id)
+          author.posts.map((post) => post._id),
         ),
       });
     }
@@ -105,7 +105,7 @@ module.exports = function(api) {
         publishedAt: post.publishedAt,
         categories: store.createReference(
           typeName.Category,
-          post.categories.map((category) => category._id)
+          post.categories.map((category) => category._id),
         ),
         author: store.createReference(typeName.Author, post.author._id),
       });

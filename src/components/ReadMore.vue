@@ -21,7 +21,7 @@ const isCollapsed = ref(true);
       variant="primary"
       size="sm"
       class="mt-1 mx-auto d-block"
-      style="margin:auto"
+      style="margin: auto"
       @click="isCollapsed = !isCollapsed"
     >
       <b-icon-chevron-down v-if="isCollapsed" />

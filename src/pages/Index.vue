@@ -115,9 +115,7 @@ export default {
     </section>
 
     <section class="container mt-4">
-      <h2 class="row m-0">
-        Posts
-      </h2>
+      <h2 class="row m-0">Posts</h2>
       <div class="row">
         <div
           class="col-lg-4 col-md-6 col-12 p-2"
@@ -140,9 +138,7 @@ export default {
     </section>
 
     <section v-if="pending" class="container mt-5">
-      <h2 class="row px-2 m-0">
-        Anime
-      </h2>
+      <h2 class="row px-2 m-0">Anime</h2>
       <div class="row p-0">
         <div
           class="col-6 col-sm-4 col-md-3 col-lg-2 p-2"
@@ -155,9 +151,7 @@ export default {
     </section>
 
     <section v-else class="container mt-5">
-      <h2 class="row px-2">
-        Anime
-      </h2>
+      <h2 class="row px-2">Anime</h2>
       <div class="row p-0">
         <div
           class="col-6 col-sm-4 col-md-3 col-lg-2 p-2"

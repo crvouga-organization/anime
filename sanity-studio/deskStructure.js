@@ -8,11 +8,9 @@ export default () =>
       S.listItem()
         .title("Settings")
         .child(
-          S.document()
-            .schemaType("siteSettings")
-            .documentId("siteSettings")
+          S.document().schemaType("siteSettings").documentId("siteSettings"),
         ),
       ...S.documentTypeListItems().filter(
-        (listItem) => !["siteSettings"].includes(listItem.getId())
+        (listItem) => !["siteSettings"].includes(listItem.getId()),
       ),
     ]);

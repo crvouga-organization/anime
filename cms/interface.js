@@ -29,7 +29,7 @@ const CategorySchema = z.object({
   posts: z.array(
     z.object({
       _id: z.string(),
-    })
+    }),
   ),
 });
 
@@ -48,7 +48,7 @@ const AuthorSchema = z.object({
   posts: z.array(
     z.object({
       _id: z.string(),
-    })
+    }),
   ),
 });
 
@@ -68,7 +68,7 @@ const PostSchema = z.object({
   categories: z.array(
     z.object({
       _id: z.string(),
-    })
+    }),
   ),
   author: z.object({
     _id: z.string(),
